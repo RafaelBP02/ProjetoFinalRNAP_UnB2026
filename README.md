@@ -1,6 +1,10 @@
 # ProjetoFinalRNAP_UnB2026
 
-Repositório do projeto final da disciplina **Redes Neurais e Aprendizado Profundo (RNAP)** da Universidade de Brasília (UnB), desenvolvido por **Rafael Berto Pereira** sob orientação do **Dr. Thiago de Paulo Faleiros**.
+
+Programa de Pós-Graduação em Informática — Universidade de Brasília (UnB)  
+Aluno: **Rafael Berto Pereira**  
+Disciplina: Redes Neurais e Aprendizado Profundo — 2026.2
+Professor da Disciplina: Prof. Dr. Díbio Leandro Borges 
 
 ## Visão geral
 
@@ -15,7 +19,7 @@ O projeto investiga quais atributos explicam as preferências humanas utilizadas
 
 A pergunta central é:
 
-> Existem atributos específicos que determinam os critérios de premiação ou penalização aplicados por anotadores humanos no alinhamento de modelos de linguagem?
+> Em que medida a incorporação de análise de tópicos a representações de SAE aprimora a precisão preditiva e a explicabilidade dos modelos de preferência humana, e de que forma a granularidade dos tópicos impacta o desempenho em diferentes datasets de RLHF?
 
 ## Metodologia
 
@@ -30,6 +34,10 @@ O pipeline experimental utiliza os seguintes componentes:
 7. Prediz preferências humanas com regressão logística.
 8. Interpreta as características relevantes usando o modelo Qwen.
 9. Compara o desempenho obtido com 0, 50, 100 e 200 tópicos.
+
+### A Importância do MALLET na Modelagem de Tópicos
+
+ O MALLET (MAchine Learning for Language Toolkit) desempenha um papel estratégico e fundamental no pipeline experimental. Realiza inferência por Amostragem de Gibbs (Gibbs Sampling). Diferente das implementações convencionais de LDA baseadas em Variational Bayes (VB), o MALLET utiliza amostragem de Gibbs compilada em Java/C. Isso proporciona uma convergência significativamente mais estável, menor perplexidade e tópicos semanticamente mais coerentes em corpora extensos de preferências humanas (como o WIMHF).
 
 ## Estrutura do projeto
 
@@ -175,8 +183,4 @@ Li, D.; Chen, C.; and Wu, C. **Preference Leakage: A Contamination Problem in LL
 
 Qin, J.; Chen, C.; and Wu, C. **A LLM-Refined Dynamic Topic Clustering Framework for Business Forecasts with Large Corpora.** ICLR, 2026.
 
-## Autor
 
-**Rafael Berto Pereira**  
-Programa de Pós-Graduação em Informática — Universidade de Brasília (UnB)  
-Disciplina: Redes Neurais e Aprendizado Profundo — 2026.2
